@@ -4,6 +4,12 @@
 
 An agent skill for AI video-editing assistants: just name the platform, and the agent edits and exports to that platform's specs.
 
+## Pro 版 | Pro version
+
+**[Video Platforms Pro](https://www.agensi.io/r/LENGLEON?to=/skills/video-platforms-pro)** — $19，一次买断。在免费版 7 个平台的基础上增加 TikTok、Instagram、Facebook、LinkedIn、Snapchat、Pinterest（共 14 个平台），另有 20 条可直接复制的 FFmpeg 导出命令、标题/封面模板、一稿多发流程和发布前检查清单。
+
+**[Video Platforms Pro](https://www.agensi.io/r/LENGLEON?to=/skills/video-platforms-pro)** — $19 one-time purchase. Adds TikTok, Instagram, Facebook, LinkedIn, Snapchat and Pinterest (14 platforms total) to the free version's 7, plus 20 copy-paste FFmpeg export commands, title/cover templates, a one-master-to-all-platforms workflow and pre-publish checklists.
+
 ## 支持的平台 | Platforms
 
 | 平台 | 画幅 | 分辨率 | 最长 | 最大文件 |
